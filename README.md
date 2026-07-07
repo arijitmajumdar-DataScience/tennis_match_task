@@ -191,6 +191,6 @@ Adding more architecture, more patterns, or more abstraction at this point would
 
 | File | Purpose |
 |------|---------|
-| `tennis.py` | Main solution — state machine that processes points and returns winner |
-| `test_tennis.py` | Test suite with 10 edge cases and execution timer |
+| `tennis_match.py` | Main solution — state machine that processes points and returns winner |
+| `test_tennis_match.py` | Test suite with 10 edge cases and execution timer |
 | `README.md` | This file — approach, decisions, and reasoning |
