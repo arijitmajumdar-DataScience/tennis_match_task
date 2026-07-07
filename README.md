@@ -52,14 +52,14 @@ Instead of slicing the array (which creates copies), I pass an index forward. `p
 
 ## How to Run
 
-Make sure you have Python latest installed. No external libraries needed.
+Make sure you have Python latest version installed. No external libraries needed.
 
 ```bash
 # run the main script with a sample match
-python tennis.py
+python tennis_match.py
 
 # run the test suite with execution time
-python test_tennis.py
+python test_tennis_match.py
 ```
 
 Both files must be in the same folder.
@@ -148,7 +148,7 @@ After implementing the solution, I ran 10 test cases covering:
 All 10 pass. Total execution time is under 1ms.
 
 ### Snippets:
-python test_tennis.py
+python test_tennis_match.py
   PASS: test_straight_set_6_0
   PASS: test_straight_set_6_0_for_b
   PASS: test_set_6_4
